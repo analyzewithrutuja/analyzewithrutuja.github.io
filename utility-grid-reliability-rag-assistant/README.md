@@ -80,11 +80,39 @@ Example:
 > — the exact section describing NERC's role and certification as the
 > Electric Reliability Organization.
 
+## LangGraph agent
+
+`scripts/agent.py` wraps retrieval in a LangGraph state graph that checks its
+own work:
+
+```
+retrieve -> grade --(relevant)--> generate -> verify -> answer
+              |                      ^          |
+              |                      +-(bad citations, retry once)
+              +--(weak)--> rewrite --> retrieve
+              +--(still weak or off-topic)--> refuse
+```
+
+- **Grade:** a best-passage similarity under 0.5 is treated as weak. The
+  threshold comes from a handful of on- and off-topic questions, not a tuned
+  evaluation.
+- **Rewrite:** one retry. Llama-3.1-8B rewrites the question when
+  `GROQ_API_KEY` is set; otherwise a small plain-language glossary is used.
+- **Verify:** checks that the answer cites only sources that were retrieved. It
+  does not check that each claim is supported by the cited passage.
+- **Refuse:** says the documents do not cover the question instead of guessing.
+
+```bash
+cd scripts
+python agent.py "how do we keep the lights on"
+python test_agent.py            # 8 path tests with a fake search and LLM
+```
+
 ## How to run
 
 ```bash
 cd scripts
-pip install pypdf sentence-transformers faiss-cpu streamlit groq
+pip install pypdf sentence-transformers faiss-cpu streamlit groq langgraph
 python3 build_index.py          # rebuilds chunks.jsonl + faiss.index from data/raw/
 python3 query_index.py          # prints retrieval results for 5 test queries
 streamlit run rag_app.py        # full Q&A interface
@@ -98,4 +126,4 @@ citation-backed answers.
 ## Tech stack
 
 Python, pypdf, sentence-transformers (embeddings), FAISS (vector search),
-Streamlit (app framework), Groq API / Llama-3.1-8B (generation).
+Streamlit (app framework), LangGraph (agent workflow), Groq API / Llama-3.1-8B (generation).
