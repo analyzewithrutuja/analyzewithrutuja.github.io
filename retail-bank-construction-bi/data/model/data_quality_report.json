@@ -1,0 +1,9 @@
+{
+  "contractor_name_variants": 30,
+  "contractor_golden_records": 6,
+  "duplicate_invoices_removed": 12,
+  "orphan_invoices_quarantined": 3,
+  "approved_without_approver": 6,
+  "self_approved_change_orders": 48,
+  "spend_reconciled_to_invoices": true
+}

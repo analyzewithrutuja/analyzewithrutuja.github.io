@@ -1,0 +1,14 @@
+-- Model: dim_project 1:* fact_cost / fact_milestone / fact_change_order (project_id); dim_contractor 1:* dim_project (contractor_key)
+Approved Budget = SUM(fact_cost[approved_budget])
+Revised Budget = [Approved Budget] + SUM(fact_cost[approved_changes])
+Actual Spend = SUM(fact_cost[actual_spend])
+Change Order % = DIVIDE(SUM(fact_cost[approved_changes]), [Approved Budget])
+Pending Change Value = SUM(fact_cost[pending_changes])
+Avg Slip Days = AVERAGE(fact_milestone[slip_days])
+Handovers = CALCULATE(COUNTROWS(fact_milestone), fact_milestone[phase] = "Handover", NOT ISBLANK(fact_milestone[actual_date]))
+Handover Within 30 Days % =
+DIVIDE(
+    CALCULATE([Handovers], fact_milestone[slip_days] <= 30),
+    [Handovers]
+)
+Control Exceptions = SUM(fact_change_order[control_exception])

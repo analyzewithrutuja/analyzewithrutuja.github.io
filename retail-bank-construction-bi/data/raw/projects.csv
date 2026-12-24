@@ -1,0 +1,161 @@
+project_id,branch_code,region,state,project_type,contractor_name,approved_budget,planned_start
+PRJ-0001,BR1001,West,NV,Full Refurbishment,Keystone Fitout Group LLC,1008000.0,2025-02-23
+PRJ-0002,BR1002,East,FL,ATM / ADA Upgrade,  Harbor Point Contracting ,114000.0,2026-01-20
+PRJ-0003,BR1003,East,FL,ATM / ADA Upgrade,Lakeshore General LLC,110000.0,2025-08-10
+PRJ-0004,BR1004,East,NY,Full Refurbishment,Blue Mesa Construction,1006000.0,2025-01-25
+PRJ-0005,BR1005,East,NC,Full Refurbishment,Keystone Fitout Group LLC,795000.0,2025-12-24
+PRJ-0006,BR1006,Central,CO,Teller-to-Universal Banker Refit,Lakeshore General LLC,360000.0,2026-01-12
+PRJ-0007,BR1007,East,NY,Full Refurbishment,IRONWOOD INTERIORS,906000.0,2025-06-20
+PRJ-0008,BR1008,Central,IL,Teller-to-Universal Banker Refit,Ironwood Interiors LLC,272000.0,2026-06-02
+PRJ-0009,BR1009,West,NV,Teller-to-Universal Banker Refit,Lakeshore General LLC,301000.0,2025-01-18
+PRJ-0010,BR1010,Central,CO,ATM / ADA Upgrade,Keystone Fitout Group Inc.,83000.0,2025-04-16
+PRJ-0011,BR1011,West,AZ,New Build,Blue Mesa Construction LLC,2652000.0,2026-07-02
+PRJ-0012,BR1012,Central,IL,ATM / ADA Upgrade,Ironwood Interiors Inc.,88000.0,2026-06-27
+PRJ-0013,BR1013,West,AZ,Teller-to-Universal Banker Refit,Blue Mesa Construction,374000.0,2026-06-27
+PRJ-0014,BR1014,West,NV,New Build,Blue Mesa Construction,2558000.0,2025-10-21
+PRJ-0015,BR1015,Central,TX,Full Refurbishment,LAKESHORE GENERAL,898000.0,2025-08-27
+PRJ-0016,BR1016,West,NV,Teller-to-Universal Banker Refit,Blue Mesa Construction Inc.,285000.0,2025-12-06
+PRJ-0017,BR1017,Central,IL,Teller-to-Universal Banker Refit,Summit Ridge Builders Inc.,392000.0,2025-05-27
+PRJ-0018,BR1018,East,NY,Full Refurbishment,HARBOR POINT CONTRACTING,740000.0,2026-06-28
+PRJ-0019,BR1019,Central,TX,Teller-to-Universal Banker Refit,Ironwood Interiors Inc.,355000.0,2025-01-12
+PRJ-0020,BR1020,Central,CO,ATM / ADA Upgrade,BLUE MESA CONSTRUCTION,77000.0,2025-05-20
+PRJ-0021,BR1021,East,FL,ATM / ADA Upgrade,Ironwood Interiors LLC,86000.0,2025-06-16
+PRJ-0022,BR1022,West,CA,New Build,  Ironwood Interiors ,2465000.0,2026-02-27
+PRJ-0023,BR1023,East,NC,Teller-to-Universal Banker Refit,Blue Mesa Construction,357000.0,2026-01-04
+PRJ-0024,BR1024,West,CA,Full Refurbishment,Blue Mesa Construction,914000.0,2025-08-18
+PRJ-0025,BR1025,Central,CO,Full Refurbishment,IRONWOOD INTERIORS,981000.0,2025-07-16
+PRJ-0026,BR1026,West,NV,Full Refurbishment,SUMMIT RIDGE BUILDERS,800000.0,2026-02-25
+PRJ-0027,BR1027,Central,TX,ATM / ADA Upgrade,  Lakeshore General ,109000.0,2025-08-31
+PRJ-0028,BR1028,East,NC,ATM / ADA Upgrade,Ironwood Interiors Inc.,118000.0,2025-03-26
+PRJ-0029,BR1029,West,AZ,New Build,LAKESHORE GENERAL,2171000.0,2025-04-23
+PRJ-0030,BR1030,West,AZ,ATM / ADA Upgrade,HARBOR POINT CONTRACTING,103000.0,2025-08-13
+PRJ-0031,BR1031,Central,CO,Teller-to-Universal Banker Refit,Lakeshore General,325000.0,2026-03-08
+PRJ-0032,BR1032,East,FL,ATM / ADA Upgrade,Harbor Point Contracting LLC,96000.0,2025-07-07
+PRJ-0033,BR1033,Central,IL,ATM / ADA Upgrade,Keystone Fitout Group LLC,108000.0,2025-08-14
+PRJ-0034,BR1034,East,FL,ATM / ADA Upgrade,Keystone Fitout Group LLC,91000.0,2026-04-28
+PRJ-0035,BR1035,Central,TX,ATM / ADA Upgrade,  Keystone Fitout Group ,119000.0,2025-12-29
+PRJ-0036,BR1036,East,FL,Full Refurbishment,Ironwood Interiors,841000.0,2026-05-17
+PRJ-0037,BR1037,East,FL,ATM / ADA Upgrade,  Harbor Point Contracting ,105000.0,2025-05-29
+PRJ-0038,BR1038,West,NV,New Build,  Keystone Fitout Group ,2335000.0,2025-02-08
+PRJ-0039,BR1039,West,AZ,Teller-to-Universal Banker Refit,Summit Ridge Builders Inc.,326000.0,2025-01-22
+PRJ-0040,BR1040,West,AZ,New Build,KEYSTONE FITOUT GROUP,2123000.0,2025-01-23
+PRJ-0041,BR1041,Central,IL,Full Refurbishment,Ironwood Interiors LLC,976000.0,2026-07-17
+PRJ-0042,BR1042,West,AZ,Teller-to-Universal Banker Refit,Keystone Fitout Group,362000.0,2025-07-02
+PRJ-0043,BR1043,Central,IL,Full Refurbishment,IRONWOOD INTERIORS,934000.0,2026-07-06
+PRJ-0044,BR1044,Central,IL,ATM / ADA Upgrade,LAKESHORE GENERAL,94000.0,2025-10-21
+PRJ-0045,BR1045,Central,IL,Teller-to-Universal Banker Refit,Ironwood Interiors,361000.0,2025-11-01
+PRJ-0046,BR1046,Central,IL,New Build,  Lakeshore General ,2978000.0,2025-08-05
+PRJ-0047,BR1047,Central,TX,Full Refurbishment,Summit Ridge Builders,942000.0,2025-07-15
+PRJ-0048,BR1048,Central,TX,Full Refurbishment,IRONWOOD INTERIORS,779000.0,2025-03-18
+PRJ-0049,BR1049,Central,CO,New Build,Summit Ridge Builders Inc.,2249000.0,2025-05-10
+PRJ-0050,BR1050,West,NV,Teller-to-Universal Banker Refit,Keystone Fitout Group LLC,362000.0,2025-06-20
+PRJ-0051,BR1051,East,NY,Full Refurbishment,  Summit Ridge Builders ,1004000.0,2025-12-17
+PRJ-0052,BR1052,West,CA,Full Refurbishment,Ironwood Interiors,883000.0,2025-08-14
+PRJ-0053,BR1053,Central,CO,Full Refurbishment,LAKESHORE GENERAL,777000.0,2025-01-22
+PRJ-0054,BR1054,East,NY,ATM / ADA Upgrade,Summit Ridge Builders,91000.0,2025-11-15
+PRJ-0055,BR1055,Central,CO,Teller-to-Universal Banker Refit,Ironwood Interiors LLC,324000.0,2026-06-22
+PRJ-0056,BR1056,East,FL,Teller-to-Universal Banker Refit,LAKESHORE GENERAL,259000.0,2025-07-07
+PRJ-0057,BR1057,Central,TX,ATM / ADA Upgrade,  Keystone Fitout Group ,102000.0,2025-05-28
+PRJ-0058,BR1058,East,FL,ATM / ADA Upgrade,Lakeshore General,118000.0,2025-01-17
+PRJ-0059,BR1059,Central,IL,New Build,BLUE MESA CONSTRUCTION,2283000.0,2025-09-17
+PRJ-0060,BR1060,East,NY,Full Refurbishment,Lakeshore General,917000.0,2026-06-12
+PRJ-0061,BR1061,Central,TX,Teller-to-Universal Banker Refit,Summit Ridge Builders Inc.,399000.0,2026-07-19
+PRJ-0062,BR1062,East,NY,Full Refurbishment,Keystone Fitout Group Inc.,966000.0,2026-03-30
+PRJ-0063,BR1063,West,AZ,ATM / ADA Upgrade,Summit Ridge Builders,83000.0,2025-03-29
+PRJ-0064,BR1064,Central,IL,Full Refurbishment,LAKESHORE GENERAL,967000.0,2025-03-13
+PRJ-0065,BR1065,West,NV,Full Refurbishment,Harbor Point Contracting,1015000.0,2026-06-23
+PRJ-0066,BR1066,Central,TX,New Build,Keystone Fitout Group Inc.,1921000.0,2025-01-11
+PRJ-0067,BR1067,East,NY,Full Refurbishment,SUMMIT RIDGE BUILDERS,842000.0,2025-10-25
+PRJ-0068,BR1068,East,NC,New Build,HARBOR POINT CONTRACTING,2045000.0,2025-12-18
+PRJ-0069,BR1069,West,NV,ATM / ADA Upgrade,Blue Mesa Construction,101000.0,2026-06-02
+PRJ-0070,BR1070,West,AZ,Full Refurbishment,Keystone Fitout Group Inc.,720000.0,2026-05-06
+PRJ-0071,BR1071,Central,CO,Full Refurbishment,  Keystone Fitout Group ,762000.0,2026-03-19
+PRJ-0072,BR1072,East,FL,Full Refurbishment,LAKESHORE GENERAL,1033000.0,2025-11-26
+PRJ-0073,BR1073,West,AZ,Full Refurbishment,Blue Mesa Construction,885000.0,2026-06-30
+PRJ-0074,BR1074,East,FL,Full Refurbishment,Summit Ridge Builders Inc.,1014000.0,2025-01-19
+PRJ-0075,BR1075,West,AZ,New Build,Blue Mesa Construction,2943000.0,2025-08-20
+PRJ-0076,BR1076,West,AZ,Full Refurbishment,Harbor Point Contracting,1025000.0,2025-01-31
+PRJ-0077,BR1077,Central,IL,ATM / ADA Upgrade,  Keystone Fitout Group ,112000.0,2025-07-27
+PRJ-0078,BR1078,East,NY,New Build,Ironwood Interiors LLC,2090000.0,2026-05-02
+PRJ-0079,BR1079,East,NC,New Build,Summit Ridge Builders,2131000.0,2025-11-20
+PRJ-0080,BR1080,West,CA,Full Refurbishment,Ironwood Interiors Inc.,721000.0,2025-10-11
+PRJ-0081,BR1081,East,FL,ATM / ADA Upgrade,Keystone Fitout Group,96000.0,2025-02-08
+PRJ-0082,BR1082,Central,CO,Teller-to-Universal Banker Refit,Harbor Point Contracting LLC,362000.0,2025-09-20
+PRJ-0083,BR1083,West,NV,ATM / ADA Upgrade,BLUE MESA CONSTRUCTION,109000.0,2026-02-06
+PRJ-0084,BR1084,East,FL,New Build,Keystone Fitout Group Inc.,2440000.0,2025-05-20
+PRJ-0085,BR1085,East,NY,Full Refurbishment,Lakeshore General LLC,772000.0,2026-03-02
+PRJ-0086,BR1086,West,NV,Full Refurbishment,  Lakeshore General ,926000.0,2025-01-19
+PRJ-0087,BR1087,East,NC,Full Refurbishment,Harbor Point Contracting Inc.,869000.0,2025-08-22
+PRJ-0088,BR1088,East,NY,Teller-to-Universal Banker Refit,Summit Ridge Builders,373000.0,2025-08-29
+PRJ-0089,BR1089,East,NC,Full Refurbishment,Summit Ridge Builders LLC,966000.0,2025-04-03
+PRJ-0090,BR1090,East,NY,Full Refurbishment,SUMMIT RIDGE BUILDERS,785000.0,2025-05-28
+PRJ-0091,BR1091,East,FL,Teller-to-Universal Banker Refit,  Ironwood Interiors ,286000.0,2025-08-13
+PRJ-0092,BR1092,East,FL,New Build,Blue Mesa Construction Inc.,2177000.0,2025-10-14
+PRJ-0093,BR1093,East,NY,ATM / ADA Upgrade,  Keystone Fitout Group ,114000.0,2025-06-23
+PRJ-0094,BR1094,West,CA,Full Refurbishment,Ironwood Interiors,701000.0,2025-09-16
+PRJ-0095,BR1095,West,NV,Teller-to-Universal Banker Refit,Harbor Point Contracting,285000.0,2025-01-15
+PRJ-0096,BR1096,Central,CO,Teller-to-Universal Banker Refit,Blue Mesa Construction Inc.,383000.0,2025-12-29
+PRJ-0097,BR1097,East,FL,New Build,Blue Mesa Construction LLC,2746000.0,2025-06-27
+PRJ-0098,BR1098,West,NV,Teller-to-Universal Banker Refit,Harbor Point Contracting Inc.,290000.0,2026-04-24
+PRJ-0099,BR1099,Central,CO,Full Refurbishment,Ironwood Interiors Inc.,716000.0,2025-01-06
+PRJ-0100,BR1100,East,NC,ATM / ADA Upgrade,Summit Ridge Builders,97000.0,2026-03-05
+PRJ-0101,BR1101,Central,CO,Teller-to-Universal Banker Refit,HARBOR POINT CONTRACTING,304000.0,2025-07-10
+PRJ-0102,BR1102,West,AZ,Teller-to-Universal Banker Refit,SUMMIT RIDGE BUILDERS,259000.0,2026-04-26
+PRJ-0103,BR1103,West,NV,Teller-to-Universal Banker Refit,Lakeshore General Inc.,342000.0,2026-06-23
+PRJ-0104,BR1104,West,CA,Full Refurbishment,SUMMIT RIDGE BUILDERS,854000.0,2025-04-06
+PRJ-0105,BR1105,Central,IL,Teller-to-Universal Banker Refit,IRONWOOD INTERIORS,278000.0,2026-02-24
+PRJ-0106,BR1106,East,NY,New Build,LAKESHORE GENERAL,2648000.0,2025-07-15
+PRJ-0107,BR1107,Central,CO,Full Refurbishment,Summit Ridge Builders LLC,838000.0,2025-11-05
+PRJ-0108,BR1108,West,AZ,Full Refurbishment,Keystone Fitout Group LLC,831000.0,2026-04-04
+PRJ-0109,BR1109,East,FL,Teller-to-Universal Banker Refit,Blue Mesa Construction,347000.0,2025-06-05
+PRJ-0110,BR1110,West,AZ,ATM / ADA Upgrade,SUMMIT RIDGE BUILDERS,96000.0,2025-03-20
+PRJ-0111,BR1111,West,CA,Full Refurbishment,  Harbor Point Contracting ,940000.0,2025-04-17
+PRJ-0112,BR1112,East,FL,Teller-to-Universal Banker Refit,  Lakeshore General ,358000.0,2025-08-26
+PRJ-0113,BR1113,West,AZ,Full Refurbishment,HARBOR POINT CONTRACTING,693000.0,2025-06-11
+PRJ-0114,BR1114,West,CA,ATM / ADA Upgrade,  Keystone Fitout Group ,116000.0,2025-01-31
+PRJ-0115,BR1115,West,NV,New Build,Harbor Point Contracting LLC,2404000.0,2025-06-03
+PRJ-0116,BR1116,Central,IL,Full Refurbishment,Lakeshore General,995000.0,2025-05-29
+PRJ-0117,BR1117,West,AZ,Full Refurbishment,Ironwood Interiors LLC,1036000.0,2026-06-16
+PRJ-0118,BR1118,West,CA,Teller-to-Universal Banker Refit,Blue Mesa Construction Inc.,359000.0,2025-10-07
+PRJ-0119,BR1119,West,NV,ATM / ADA Upgrade,Blue Mesa Construction Inc.,89000.0,2025-07-23
+PRJ-0120,BR1120,West,AZ,Full Refurbishment,  Ironwood Interiors ,931000.0,2025-09-12
+PRJ-0121,BR1121,East,NC,Teller-to-Universal Banker Refit,  Blue Mesa Construction ,312000.0,2025-05-22
+PRJ-0122,BR1122,Central,CO,ATM / ADA Upgrade,  Lakeshore General ,103000.0,2025-12-14
+PRJ-0123,BR1123,West,AZ,ATM / ADA Upgrade,Ironwood Interiors LLC,106000.0,2025-12-13
+PRJ-0124,BR1124,West,AZ,New Build,Harbor Point Contracting LLC,2204000.0,2026-07-12
+PRJ-0125,BR1125,Central,IL,Full Refurbishment,Ironwood Interiors LLC,706000.0,2026-02-17
+PRJ-0126,BR1126,Central,CO,Full Refurbishment,Lakeshore General LLC,890000.0,2026-03-12
+PRJ-0127,BR1127,East,FL,ATM / ADA Upgrade,Lakeshore General LLC,104000.0,2026-01-24
+PRJ-0128,BR1128,West,CA,ATM / ADA Upgrade,HARBOR POINT CONTRACTING,86000.0,2025-03-31
+PRJ-0129,BR1129,Central,CO,Full Refurbishment,KEYSTONE FITOUT GROUP,684000.0,2025-06-26
+PRJ-0130,BR1130,West,NV,Teller-to-Universal Banker Refit,  Summit Ridge Builders ,266000.0,2026-01-28
+PRJ-0131,BR1131,West,CA,New Build,Ironwood Interiors,2215000.0,2026-04-23
+PRJ-0132,BR1132,West,NV,Full Refurbishment,  Lakeshore General ,992000.0,2025-08-08
+PRJ-0133,BR1133,Central,IL,Full Refurbishment,Blue Mesa Construction LLC,726000.0,2025-03-01
+PRJ-0134,BR1134,East,NY,Teller-to-Universal Banker Refit,Harbor Point Contracting,387000.0,2025-09-06
+PRJ-0135,BR1135,East,NC,Teller-to-Universal Banker Refit,Ironwood Interiors,319000.0,2025-10-23
+PRJ-0136,BR1136,East,NY,Full Refurbishment,Summit Ridge Builders,857000.0,2026-05-09
+PRJ-0137,BR1137,Central,CO,Teller-to-Universal Banker Refit,Harbor Point Contracting Inc.,399000.0,2025-01-14
+PRJ-0138,BR1138,West,AZ,Full Refurbishment,Blue Mesa Construction Inc.,808000.0,2025-04-08
+PRJ-0139,BR1139,East,NC,Teller-to-Universal Banker Refit,  Summit Ridge Builders ,261000.0,2025-03-27
+PRJ-0140,BR1140,West,AZ,Teller-to-Universal Banker Refit,  Harbor Point Contracting ,305000.0,2025-02-08
+PRJ-0141,BR1141,West,AZ,Teller-to-Universal Banker Refit,Blue Mesa Construction LLC,339000.0,2026-05-04
+PRJ-0142,BR1142,Central,TX,Full Refurbishment,Blue Mesa Construction Inc.,903000.0,2025-10-13
+PRJ-0143,BR1143,Central,IL,Teller-to-Universal Banker Refit,BLUE MESA CONSTRUCTION,290000.0,2026-02-25
+PRJ-0144,BR1144,East,FL,Full Refurbishment,IRONWOOD INTERIORS,991000.0,2025-11-15
+PRJ-0145,BR1145,West,CA,ATM / ADA Upgrade,Harbor Point Contracting Inc.,77000.0,2025-11-13
+PRJ-0146,BR1146,West,CA,Full Refurbishment,  Ironwood Interiors ,784000.0,2025-12-04
+PRJ-0147,BR1147,West,NV,Full Refurbishment,BLUE MESA CONSTRUCTION,979000.0,2025-05-01
+PRJ-0148,BR1148,Central,IL,ATM / ADA Upgrade,Keystone Fitout Group Inc.,106000.0,2025-10-27
+PRJ-0149,BR1149,West,NV,Teller-to-Universal Banker Refit,  Blue Mesa Construction ,307000.0,2025-05-07
+PRJ-0150,BR1150,West,CA,ATM / ADA Upgrade,Lakeshore General,101000.0,2025-10-28
+PRJ-0151,BR1151,West,AZ,ATM / ADA Upgrade,Summit Ridge Builders Inc.,106000.0,2025-08-28
+PRJ-0152,BR1152,West,AZ,ATM / ADA Upgrade,Blue Mesa Construction,107000.0,2025-03-19
+PRJ-0153,BR1153,Central,IL,Full Refurbishment,Harbor Point Contracting LLC,760000.0,2025-12-01
+PRJ-0154,BR1154,East,FL,Full Refurbishment,Summit Ridge Builders LLC,893000.0,2025-06-22
+PRJ-0155,BR1155,West,AZ,Teller-to-Universal Banker Refit,Blue Mesa Construction Inc.,288000.0,2025-08-23
+PRJ-0156,BR1156,Central,CO,ATM / ADA Upgrade,Harbor Point Contracting Inc.,78000.0,2026-06-06
+PRJ-0157,BR1157,West,NV,New Build,Lakeshore General Inc.,2686000.0,2026-03-17
+PRJ-0158,BR1158,East,NY,Full Refurbishment,Keystone Fitout Group,803000.0,2026-02-08
+PRJ-0159,BR1159,East,NC,Full Refurbishment,Blue Mesa Construction,977000.0,2025-03-29
+PRJ-0160,BR1160,West,AZ,Full Refurbishment,BLUE MESA CONSTRUCTION,859000.0,2026-01-05

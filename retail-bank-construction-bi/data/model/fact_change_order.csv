@@ -1,0 +1,219 @@
+change_order_id,project_id,reason,amount,status,requested_by,approved_by,control_exception
+CO-0001,PRJ-0001,Unforeseen site condition,59800.0,Approved,PM-B,PM-A,0
+CO-0002,PRJ-0001,Design revision,13900.0,Pending,PM-B,,0
+CO-0003,PRJ-0002,Permit requirement,4400.0,Approved,PM-B,PM-A,0
+CO-0004,PRJ-0002,Client scope add,2700.0,Approved,PM-B,PM-A,0
+CO-0005,PRJ-0003,Permit requirement,4900.0,Approved,PM-B,PM-B,1
+CO-0006,PRJ-0003,Security / vault spec,4800.0,Pending,PM-B,,0
+CO-0007,PRJ-0003,Permit requirement,4800.0,Approved,PM-A,PM-B,0
+CO-0008,PRJ-0004,Permit requirement,20100.0,Approved,PM-C,PM-A,0
+CO-0009,PRJ-0004,Unforeseen site condition,37900.0,Approved,PM-B,PM-C,0
+CO-0010,PRJ-0005,Unforeseen site condition,42100.0,Approved,PM-B,PM-A,0
+CO-0011,PRJ-0005,Client scope add,29700.0,Approved,PM-B,PM-C,0
+CO-0012,PRJ-0006,Permit requirement,6700.0,Approved,PM-A,PM-B,0
+CO-0013,PRJ-0007,Design revision,27100.0,Approved,PM-A,PM-C,0
+CO-0014,PRJ-0007,Security / vault spec,54000.0,Pending,PM-A,,0
+CO-0015,PRJ-0007,Design revision,39200.0,Approved,PM-A,PM-A,1
+CO-0016,PRJ-0008,Unforeseen site condition,11100.0,Approved,PM-B,PM-A,0
+CO-0017,PRJ-0008,Unforeseen site condition,9800.0,Rejected,PM-C,PM-A,0
+CO-0018,PRJ-0011,Client scope add,46200.0,Rejected,PM-A,PM-B,0
+CO-0019,PRJ-0012,Design revision,5000.0,Approved,PM-C,PM-A,0
+CO-0020,PRJ-0012,Permit requirement,5100.0,Approved,PM-C,PM-C,1
+CO-0021,PRJ-0012,Client scope add,4100.0,Approved,PM-B,PM-C,0
+CO-0022,PRJ-0012,Design revision,4300.0,Pending,PM-B,,0
+CO-0023,PRJ-0013,Security / vault spec,10100.0,Approved,PM-A,PM-A,1
+CO-0024,PRJ-0015,Client scope add,16200.0,Approved,PM-C,PM-C,1
+CO-0025,PRJ-0015,Unforeseen site condition,29700.0,Approved,PM-A,PM-B,0
+CO-0026,PRJ-0015,Design revision,34700.0,Approved,PM-B,PM-B,1
+CO-0027,PRJ-0015,Design revision,26600.0,Approved,PM-A,PM-B,0
+CO-0028,PRJ-0015,Design revision,60100.0,Rejected,PM-B,PM-C,0
+CO-0029,PRJ-0015,Security / vault spec,54700.0,Approved,PM-B,PM-B,1
+CO-0030,PRJ-0016,Client scope add,19200.0,Pending,PM-B,,0
+CO-0031,PRJ-0017,Unforeseen site condition,18000.0,Rejected,PM-C,PM-C,0
+CO-0032,PRJ-0017,Design revision,19400.0,Approved,PM-C,PM-A,0
+CO-0033,PRJ-0017,Client scope add,11800.0,Pending,PM-C,,0
+CO-0034,PRJ-0018,Client scope add,51200.0,Pending,PM-C,,0
+CO-0035,PRJ-0018,Client scope add,12700.0,Pending,PM-C,,0
+CO-0036,PRJ-0019,Permit requirement,24800.0,Pending,PM-A,,0
+CO-0037,PRJ-0019,Permit requirement,21400.0,Approved,PM-A,PM-A,1
+CO-0038,PRJ-0022,Permit requirement,115800.0,Approved,PM-B,PM-B,1
+CO-0039,PRJ-0022,Security / vault spec,38200.0,Approved,PM-B,PM-A,0
+CO-0040,PRJ-0022,Unforeseen site condition,140600.0,Approved,PM-A,PM-B,0
+CO-0041,PRJ-0024,Security / vault spec,21500.0,Approved,PM-C,PM-B,0
+CO-0042,PRJ-0025,Design revision,56900.0,Approved,PM-B,PM-B,1
+CO-0043,PRJ-0025,Unforeseen site condition,16600.0,Approved,PM-A,PM-C,0
+CO-0044,PRJ-0027,Permit requirement,2200.0,Pending,PM-C,,0
+CO-0045,PRJ-0029,Client scope add,29300.0,Approved,PM-B,PM-B,1
+CO-0046,PRJ-0029,Client scope add,131700.0,Approved,PM-B,PM-C,0
+CO-0047,PRJ-0029,Design revision,140200.0,Approved,PM-B,PM-B,1
+CO-0048,PRJ-0030,Design revision,2700.0,Pending,PM-B,,0
+CO-0049,PRJ-0031,Design revision,16000.0,Rejected,PM-C,PM-A,0
+CO-0050,PRJ-0031,Design revision,17900.0,Approved,PM-A,PM-C,0
+CO-0051,PRJ-0032,Client scope add,3100.0,Approved,PM-C,PM-B,0
+CO-0052,PRJ-0033,Unforeseen site condition,3700.0,Pending,PM-B,,0
+CO-0053,PRJ-0035,Security / vault spec,3800.0,Approved,PM-A,PM-B,0
+CO-0054,PRJ-0036,Design revision,41400.0,Approved,PM-A,PM-C,0
+CO-0055,PRJ-0036,Unforeseen site condition,16300.0,Pending,PM-A,,0
+CO-0056,PRJ-0036,Security / vault spec,36700.0,Pending,PM-C,,0
+CO-0057,PRJ-0037,Design revision,1300.0,Rejected,PM-A,PM-C,0
+CO-0058,PRJ-0037,Security / vault spec,2600.0,Approved,PM-C,PM-A,0
+CO-0059,PRJ-0039,Security / vault spec,9700.0,Rejected,PM-B,,0
+CO-0060,PRJ-0039,Security / vault spec,17200.0,Approved,PM-A,,1
+CO-0061,PRJ-0041,Permit requirement,44900.0,Approved,PM-A,PM-A,1
+CO-0062,PRJ-0041,Unforeseen site condition,14300.0,Approved,PM-C,PM-B,0
+CO-0063,PRJ-0042,Unforeseen site condition,4000.0,Rejected,PM-B,PM-B,0
+CO-0064,PRJ-0042,Unforeseen site condition,22700.0,Approved,PM-A,PM-C,0
+CO-0065,PRJ-0043,Unforeseen site condition,47300.0,Pending,PM-C,,0
+CO-0066,PRJ-0044,Client scope add,6400.0,Approved,PM-C,PM-C,1
+CO-0067,PRJ-0044,Permit requirement,2100.0,Approved,PM-C,PM-C,1
+CO-0068,PRJ-0046,Design revision,196900.0,Approved,PM-B,PM-B,1
+CO-0069,PRJ-0048,Permit requirement,48800.0,Rejected,PM-C,PM-B,0
+CO-0070,PRJ-0051,Unforeseen site condition,24800.0,Approved,PM-C,PM-B,0
+CO-0071,PRJ-0053,Client scope add,53900.0,Pending,PM-C,,0
+CO-0072,PRJ-0054,Design revision,6300.0,Approved,PM-B,PM-B,1
+CO-0073,PRJ-0054,Design revision,1600.0,Approved,PM-A,PM-B,0
+CO-0074,PRJ-0054,Client scope add,2700.0,Pending,PM-C,,0
+CO-0075,PRJ-0055,Permit requirement,9100.0,Rejected,PM-B,PM-C,0
+CO-0076,PRJ-0055,Security / vault spec,14200.0,Pending,PM-B,,0
+CO-0077,PRJ-0055,Security / vault spec,20900.0,Approved,PM-B,PM-B,1
+CO-0078,PRJ-0055,Unforeseen site condition,11200.0,Approved,PM-A,PM-C,0
+CO-0079,PRJ-0056,Design revision,7000.0,Approved,PM-C,PM-C,1
+CO-0080,PRJ-0057,Design revision,3700.0,Rejected,PM-C,PM-A,0
+CO-0081,PRJ-0057,Client scope add,4000.0,Approved,PM-A,PM-B,0
+CO-0082,PRJ-0058,Permit requirement,5300.0,Approved,PM-C,PM-C,1
+CO-0083,PRJ-0060,Security / vault spec,55000.0,Approved,PM-A,PM-B,0
+CO-0084,PRJ-0061,Client scope add,20100.0,Approved,PM-C,PM-C,1
+CO-0085,PRJ-0062,Permit requirement,12700.0,Approved,PM-A,PM-C,0
+CO-0086,PRJ-0063,Security / vault spec,4600.0,Approved,PM-A,PM-C,0
+CO-0087,PRJ-0065,Design revision,11800.0,Approved,PM-B,PM-C,0
+CO-0088,PRJ-0065,Client scope add,26000.0,Approved,PM-B,PM-A,0
+CO-0089,PRJ-0065,Unforeseen site condition,33600.0,Approved,PM-A,PM-B,0
+CO-0090,PRJ-0066,Design revision,44000.0,Approved,PM-C,PM-C,1
+CO-0091,PRJ-0067,Unforeseen site condition,18800.0,Pending,PM-A,,0
+CO-0092,PRJ-0070,Permit requirement,26700.0,Approved,PM-B,PM-A,0
+CO-0093,PRJ-0070,Security / vault spec,21100.0,Approved,PM-A,PM-B,0
+CO-0094,PRJ-0072,Client scope add,10700.0,Pending,PM-A,,0
+CO-0095,PRJ-0072,Design revision,64800.0,Approved,PM-C,PM-A,0
+CO-0096,PRJ-0073,Design revision,61000.0,Approved,PM-A,PM-C,0
+CO-0097,PRJ-0073,Security / vault spec,15100.0,Pending,PM-A,,0
+CO-0098,PRJ-0074,Unforeseen site condition,38200.0,Approved,PM-B,PM-B,1
+CO-0099,PRJ-0075,Client scope add,35800.0,Approved,PM-B,PM-B,1
+CO-0100,PRJ-0076,Design revision,37600.0,Approved,PM-C,PM-A,0
+CO-0101,PRJ-0076,Permit requirement,27800.0,Rejected,PM-C,PM-A,0
+CO-0102,PRJ-0077,Unforeseen site condition,3700.0,Approved,PM-A,PM-A,1
+CO-0103,PRJ-0077,Permit requirement,1600.0,Pending,PM-B,,0
+CO-0104,PRJ-0079,Design revision,50200.0,Approved,PM-A,PM-C,0
+CO-0105,PRJ-0079,Unforeseen site condition,90400.0,Approved,PM-B,PM-C,0
+CO-0106,PRJ-0079,Permit requirement,107300.0,Approved,PM-C,PM-C,1
+CO-0107,PRJ-0080,Unforeseen site condition,32900.0,Approved,PM-B,PM-B,1
+CO-0108,PRJ-0081,Design revision,4800.0,Approved,PM-B,PM-C,0
+CO-0109,PRJ-0082,Unforeseen site condition,6000.0,Rejected,PM-B,PM-A,0
+CO-0110,PRJ-0087,Client scope add,29600.0,Approved,PM-B,PM-B,1
+CO-0111,PRJ-0087,Design revision,37700.0,Approved,PM-A,PM-B,0
+CO-0112,PRJ-0087,Client scope add,11700.0,Rejected,PM-A,PM-A,0
+CO-0113,PRJ-0087,Client scope add,18700.0,Approved,PM-A,PM-C,0
+CO-0114,PRJ-0088,Design revision,22400.0,Approved,PM-B,,1
+CO-0115,PRJ-0088,Client scope add,26000.0,Approved,PM-B,PM-B,1
+CO-0116,PRJ-0089,Unforeseen site condition,63200.0,Approved,PM-C,PM-A,0
+CO-0117,PRJ-0089,Unforeseen site condition,15300.0,Approved,PM-B,PM-A,0
+CO-0118,PRJ-0089,Security / vault spec,26400.0,Pending,PM-A,,0
+CO-0119,PRJ-0091,Client scope add,16300.0,Rejected,PM-B,PM-C,0
+CO-0120,PRJ-0091,Client scope add,17900.0,Approved,PM-A,PM-A,1
+CO-0121,PRJ-0092,Client scope add,125600.0,Rejected,PM-A,PM-C,0
+CO-0122,PRJ-0092,Unforeseen site condition,67800.0,Approved,PM-C,PM-C,1
+CO-0123,PRJ-0092,Design revision,34000.0,Approved,PM-B,PM-A,0
+CO-0124,PRJ-0094,Client scope add,29400.0,Pending,PM-C,,0
+CO-0125,PRJ-0094,Security / vault spec,16700.0,Approved,PM-C,PM-A,0
+CO-0126,PRJ-0094,Client scope add,33700.0,Pending,PM-B,,0
+CO-0127,PRJ-0095,Design revision,6500.0,Approved,PM-A,PM-C,0
+CO-0128,PRJ-0095,Client scope add,19800.0,Approved,PM-C,PM-B,0
+CO-0129,PRJ-0096,Design revision,7400.0,Approved,PM-C,PM-C,1
+CO-0130,PRJ-0097,Permit requirement,130200.0,Approved,PM-B,PM-B,1
+CO-0131,PRJ-0097,Security / vault spec,39700.0,Approved,PM-A,PM-C,0
+CO-0132,PRJ-0098,Permit requirement,15700.0,Approved,PM-B,PM-B,1
+CO-0133,PRJ-0098,Client scope add,18900.0,Approved,PM-B,PM-C,0
+CO-0134,PRJ-0099,Security / vault spec,34100.0,Approved,PM-A,PM-A,1
+CO-0135,PRJ-0100,Security / vault spec,6000.0,Rejected,PM-C,PM-B,0
+CO-0136,PRJ-0100,Security / vault spec,2700.0,Approved,PM-C,PM-C,1
+CO-0137,PRJ-0100,Client scope add,6200.0,Pending,PM-A,,0
+CO-0138,PRJ-0100,Security / vault spec,2800.0,Approved,PM-B,PM-A,0
+CO-0139,PRJ-0101,Design revision,8800.0,Approved,PM-C,PM-C,1
+CO-0140,PRJ-0102,Unforeseen site condition,5400.0,Rejected,PM-C,PM-C,0
+CO-0141,PRJ-0103,Permit requirement,12400.0,Approved,PM-B,PM-B,1
+CO-0142,PRJ-0103,Permit requirement,18000.0,Approved,PM-B,PM-C,0
+CO-0143,PRJ-0104,Design revision,47600.0,Rejected,PM-C,PM-A,0
+CO-0144,PRJ-0104,Permit requirement,36700.0,Approved,PM-C,PM-A,0
+CO-0145,PRJ-0105,Permit requirement,6400.0,Approved,PM-A,PM-B,0
+CO-0146,PRJ-0105,Permit requirement,17100.0,Approved,PM-A,PM-A,1
+CO-0147,PRJ-0105,Permit requirement,13100.0,Rejected,PM-B,PM-A,0
+CO-0148,PRJ-0106,Client scope add,177900.0,Approved,PM-C,PM-B,0
+CO-0149,PRJ-0106,Unforeseen site condition,49000.0,Approved,PM-A,PM-B,0
+CO-0150,PRJ-0108,Client scope add,47300.0,Rejected,PM-B,,0
+CO-0151,PRJ-0109,Client scope add,12900.0,Pending,PM-B,,0
+CO-0152,PRJ-0110,Unforeseen site condition,3900.0,Pending,PM-B,,0
+CO-0153,PRJ-0110,Client scope add,2600.0,Pending,PM-B,,0
+CO-0154,PRJ-0110,Design revision,4000.0,Rejected,PM-A,PM-C,0
+CO-0155,PRJ-0111,Unforeseen site condition,21500.0,Rejected,PM-B,PM-C,0
+CO-0156,PRJ-0111,Design revision,16400.0,Approved,PM-A,PM-B,0
+CO-0157,PRJ-0112,Client scope add,23500.0,Approved,PM-C,,1
+CO-0158,PRJ-0114,Security / vault spec,7600.0,Approved,PM-C,PM-B,0
+CO-0159,PRJ-0114,Permit requirement,1800.0,Approved,PM-C,,1
+CO-0160,PRJ-0114,Unforeseen site condition,6700.0,Approved,PM-C,PM-B,0
+CO-0161,PRJ-0115,Unforeseen site condition,84300.0,Approved,PM-C,PM-A,0
+CO-0162,PRJ-0117,Design revision,51600.0,Approved,PM-C,PM-B,0
+CO-0163,PRJ-0120,Permit requirement,12700.0,Approved,PM-B,PM-C,0
+CO-0164,PRJ-0121,Client scope add,11200.0,Approved,PM-B,PM-B,1
+CO-0165,PRJ-0121,Permit requirement,4900.0,Approved,PM-A,PM-C,0
+CO-0166,PRJ-0122,Design revision,2200.0,Approved,PM-C,PM-A,0
+CO-0167,PRJ-0122,Unforeseen site condition,6500.0,Pending,PM-A,,0
+CO-0168,PRJ-0123,Security / vault spec,3800.0,Approved,PM-A,PM-B,0
+CO-0169,PRJ-0123,Design revision,6800.0,Rejected,PM-B,PM-B,0
+CO-0170,PRJ-0123,Unforeseen site condition,2200.0,Approved,PM-A,PM-A,1
+CO-0171,PRJ-0123,Permit requirement,4200.0,Rejected,PM-C,,0
+CO-0172,PRJ-0124,Design revision,78700.0,Approved,PM-B,PM-C,0
+CO-0173,PRJ-0127,Permit requirement,3300.0,Approved,PM-B,PM-A,0
+CO-0174,PRJ-0129,Security / vault spec,29700.0,Approved,PM-C,PM-C,1
+CO-0175,PRJ-0129,Security / vault spec,34800.0,Rejected,PM-C,PM-A,0
+CO-0176,PRJ-0129,Unforeseen site condition,11200.0,Approved,PM-A,PM-B,0
+CO-0177,PRJ-0129,Permit requirement,45100.0,Approved,PM-C,PM-C,1
+CO-0178,PRJ-0130,Design revision,14700.0,Rejected,PM-C,PM-A,0
+CO-0179,PRJ-0130,Security / vault spec,10300.0,Approved,PM-B,,1
+CO-0180,PRJ-0130,Permit requirement,12000.0,Approved,PM-C,PM-B,0
+CO-0181,PRJ-0130,Permit requirement,12900.0,Pending,PM-B,,0
+CO-0182,PRJ-0131,Client scope add,81500.0,Pending,PM-A,,0
+CO-0183,PRJ-0131,Permit requirement,91200.0,Approved,PM-A,PM-C,0
+CO-0184,PRJ-0131,Security / vault spec,47800.0,Approved,PM-C,PM-B,0
+CO-0185,PRJ-0132,Permit requirement,58700.0,Approved,PM-C,,1
+CO-0186,PRJ-0132,Permit requirement,66500.0,Pending,PM-A,,0
+CO-0187,PRJ-0132,Security / vault spec,13100.0,Rejected,PM-C,PM-A,0
+CO-0188,PRJ-0134,Unforeseen site condition,26100.0,Approved,PM-B,PM-C,0
+CO-0189,PRJ-0135,Design revision,12700.0,Approved,PM-A,PM-A,1
+CO-0190,PRJ-0137,Unforeseen site condition,26200.0,Approved,PM-C,PM-B,0
+CO-0191,PRJ-0138,Security / vault spec,27800.0,Rejected,PM-C,PM-B,0
+CO-0192,PRJ-0139,Client scope add,10400.0,Approved,PM-C,PM-B,0
+CO-0193,PRJ-0139,Security / vault spec,16400.0,Rejected,PM-C,PM-C,0
+CO-0194,PRJ-0140,Design revision,6900.0,Pending,PM-B,,0
+CO-0195,PRJ-0141,Unforeseen site condition,22200.0,Approved,PM-C,PM-B,0
+CO-0196,PRJ-0141,Security / vault spec,20500.0,Approved,PM-A,PM-A,1
+CO-0197,PRJ-0141,Design revision,13400.0,Pending,PM-C,,0
+CO-0198,PRJ-0141,Permit requirement,4800.0,Approved,PM-B,PM-A,0
+CO-0199,PRJ-0143,Client scope add,17200.0,Approved,PM-C,PM-A,0
+CO-0200,PRJ-0144,Security / vault spec,18200.0,Pending,PM-C,,0
+CO-0201,PRJ-0145,Client scope add,2600.0,Pending,PM-A,,0
+CO-0202,PRJ-0148,Design revision,7400.0,Approved,PM-C,PM-B,0
+CO-0203,PRJ-0148,Permit requirement,1400.0,Pending,PM-B,,0
+CO-0204,PRJ-0148,Unforeseen site condition,5200.0,Approved,PM-B,PM-B,1
+CO-0205,PRJ-0150,Permit requirement,2500.0,Approved,PM-A,PM-B,0
+CO-0206,PRJ-0151,Client scope add,1400.0,Rejected,PM-C,PM-A,0
+CO-0207,PRJ-0152,Security / vault spec,1400.0,Pending,PM-B,,0
+CO-0208,PRJ-0153,Permit requirement,50400.0,Approved,PM-A,PM-A,1
+CO-0209,PRJ-0153,Security / vault spec,26500.0,Approved,PM-A,PM-B,0
+CO-0210,PRJ-0154,Unforeseen site condition,37300.0,Approved,PM-A,PM-A,1
+CO-0211,PRJ-0155,Security / vault spec,19700.0,Approved,PM-B,PM-C,0
+CO-0212,PRJ-0155,Client scope add,9500.0,Rejected,PM-B,PM-B,0
+CO-0213,PRJ-0157,Client scope add,139200.0,Approved,PM-B,PM-A,0
+CO-0214,PRJ-0158,Design revision,23700.0,Pending,PM-A,,0
+CO-0215,PRJ-0159,Design revision,44500.0,Approved,PM-C,PM-B,0
+CO-0216,PRJ-0160,Design revision,13700.0,Approved,PM-B,PM-C,0
+CO-0217,PRJ-0160,Permit requirement,36900.0,Approved,PM-C,PM-A,0
+CO-0218,PRJ-0160,Security / vault spec,50900.0,Approved,PM-A,PM-C,0
