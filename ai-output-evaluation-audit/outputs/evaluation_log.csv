@@ -1,0 +1,55 @@
+claim_id,claim,type,verdict,rationale
+1,"The business had 1,200 orders.",numeric,Accurate,"Matches the recomputed value (1,200.00)."
+2,"North brought in $43,054 in revenue.",numeric,Accurate,"Matches the recomputed value (43,053.55)."
+3,South averaged $113.36 per order.,numeric,Accurate,Matches the recomputed value (113.36).
+4,East had a return rate of 11.1%.,numeric,Inaccurate,States 11.10; the data gives 9.41.
+5,West had 311 orders.,numeric,Accurate,Matches the recomputed value (311.00).
+6,"Online brought in $103,663 in revenue.",numeric,Inaccurate,"States 103,663.00; the data gives 87,850.25."
+7,Store averaged $121.24 per order.,numeric,Accurate,Matches the recomputed value (121.24).
+8,Q1 had a return rate of 8.7%.,numeric,Inaccurate,States 8.70; the data gives 7.38.
+9,Q2 had 279 orders.,numeric,Accurate,Matches the recomputed value (279.00).
+10,"Q3 brought in $36,902 in revenue.",numeric,Accurate,"Matches the recomputed value (36,901.57)."
+11,Q4 averaged $118.54 per order.,numeric,Accurate,Matches the recomputed value (118.54).
+12,The business had a return rate of 11.0%.,numeric,Inaccurate,States 11.00; the data gives 9.33.
+13,North had 364 orders.,numeric,Accurate,Matches the recomputed value (364.00).
+14,"South brought in $26,980 in revenue.",numeric,Accurate,"Matches the recomputed value (26,979.80)."
+15,East averaged $123.73 per order.,numeric,Accurate,Matches the recomputed value (123.73).
+16,West had a return rate of 9.1%.,numeric,Inaccurate,States 9.10; the data gives 7.72.
+17,Online had 742 orders.,numeric,Accurate,Matches the recomputed value (742.00).
+18,"Store brought in $55,527 in revenue.",numeric,Accurate,"Matches the recomputed value (55,527.32)."
+19,Q1 averaged $146.21 per order.,numeric,Inaccurate,States 146.21; the data gives 123.91.
+20,Q2 had a return rate of 10.6%.,numeric,Inaccurate,States 10.60; the data gives 8.96.
+21,Q3 had 316 orders.,numeric,Accurate,Matches the recomputed value (316.00).
+22,"Q4 brought in $36,392 in revenue.",numeric,Accurate,"Matches the recomputed value (36,392.14)."
+23,The business averaged $119.48 per order.,numeric,Accurate,Matches the recomputed value (119.48).
+24,North had a return rate of 12.0%.,numeric,Inaccurate,States 12.00; the data gives 10.16.
+25,South had 238 orders.,numeric,Accurate,Matches the recomputed value (238.00).
+26,"East brought in $35,511 in revenue.",numeric,Accurate,"Matches the recomputed value (35,510.89)."
+27,West averaged $121.65 per order.,numeric,Accurate,Matches the recomputed value (121.65).
+28,Online had a return rate of 9.2%.,numeric,Inaccurate,States 9.20; the data gives 7.82.
+29,Store had 458 orders.,numeric,Accurate,Matches the recomputed value (458.00).
+30,"Q1 brought in $36,925 in revenue.",numeric,Accurate,"Matches the recomputed value (36,924.84)."
+31,Q2 averaged $118.85 per order.,numeric,Accurate,Matches the recomputed value (118.85).
+32,Q3 had a return rate of 11.6%.,numeric,Inaccurate,States 11.60; the data gives 9.81.
+33,Q4 had 307 orders.,numeric,Accurate,Matches the recomputed value (307.00).
+34,"The business brought in $143,378 in revenue.",numeric,Accurate,"Matches the recomputed value (143,377.57)."
+35,North averaged $118.28 per order.,numeric,Accurate,Matches the recomputed value (118.28).
+36,South had a return rate of 11.9%.,numeric,Inaccurate,States 11.90; the data gives 10.08.
+37,East had 287 orders.,numeric,Accurate,Matches the recomputed value (287.00).
+38,"West brought in $37,833 in revenue.",numeric,Accurate,"Matches the recomputed value (37,833.33)."
+39,Online averaged $118.40 per order.,numeric,Accurate,Matches the recomputed value (118.40).
+40,Store had a return rate of 13.9%.,numeric,Inaccurate,States 13.90; the data gives 11.79.
+41,Q1 had 298 orders.,numeric,Accurate,Matches the recomputed value (298.00).
+42,"Q2 brought in $33,159 in revenue.",numeric,Accurate,"Matches the recomputed value (33,159.02)."
+43,Q3 averaged $116.78 per order.,numeric,Accurate,Matches the recomputed value (116.78).
+44,Q4 had a return rate of 13.1%.,numeric,Inaccurate,States 13.10; the data gives 11.07.
+45,Online orders are returned less often because online shoppers are more loyal.,judgement,Unsupported,"The data has no loyalty field, so the stated cause cannot be tested."
+46,Revenue will keep growing next year.,judgement,Unsupported,One year of quarterly data gives no basis for a forecast.
+47,A marketing campaign drove the strongest quarter.,judgement,Unsupported,No campaign or spend data exists in the table.
+48,North customers are more satisfied than South customers.,judgement,Unsupported,No satisfaction measure was collected.
+49,Returns are caused by shipping delays.,judgement,Unsupported,There are no shipping dates or return reasons.
+50,The company should be proud of its brand heritage.,judgement,Irrelevant,Does not answer a question about sales or returns.
+51,Retail has existed for thousands of years.,judgement,Irrelevant,General background with no link to this dataset.
+52,Online was the only sales channel.,judgement,Inconsistent,Conflicts with the Store orders in the data and with claims about Store.
+53,Every region had zero returns.,judgement,Inconsistent,Conflicts with the returned flag and with the return-rate claims.
+54,"The table records orders by region, channel and quarter.",judgement,Accurate,All three fields are present in the table.
